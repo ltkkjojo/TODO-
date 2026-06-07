@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TODO 应用</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>📝 我的待办事项</h1>
+      <p class="subtitle">保持专注，完成更多</p>
+    </header>
+
+    <div class="todo-input-area">
+      <input
+        type="text"
+        id="taskInput"
+        placeholder="添加新任务..."
+        autocomplete="off"
+      >
+      <button id="addBtn" class="btn-add">添加</button>
+    </div>
+
+    <div class="filter-area">
+      <button class="filter-btn active" data-filter="all">全部</button>
+      <button class="filter-btn" data-filter="active">进行中</button>
+      <button class="filter-btn" data-filter="completed">已完成</button>
+    </div>
+
+    <ul id="taskList" class="task-list"></ul>
+
+    <div class="footer">
+      <span id="taskCounter">0 项任务</span>
+      <button id="clearCompleted" class="btn-clear">清除已完成</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
