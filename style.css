@@ -113,7 +113,7 @@ header h1 {
 
 .btn-add {
   padding: 12px 22px;
-  background: var(--color-primary);
+  background: #f06292;
   color: #fff;
   border: none;
   border-radius: var(--radius-sm);
@@ -125,7 +125,7 @@ header h1 {
 }
 
 .btn-add:hover {
-  background: var(--color-primary-hover);
+  background: #ec407a;
   transform: translateY(-1px);
   box-shadow: var(--shadow-md);
 }
